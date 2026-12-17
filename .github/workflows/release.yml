@@ -17,7 +17,7 @@ env:
 
 jobs:
   release:
-    runs-on: runs-on=${{ github.run_id }}/runner=2cpu-linux-x64/spot=false
+    runs-on: runs-on=${{ github.run_id }}/runner=2cpu-linux-x64/spot=false/volume=60gb
     env:
       IMAGE: ghcr.io/${{ github.repository }}
       CANDIDATE: jellyfin:candidate
